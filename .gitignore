@@ -1,0 +1,48 @@
+# Terraform working directory
+.terraform/
+.terraform.tfstate.lock.info
+
+# State files - never commit, they hold secrets in plaintext
+*.tfstate
+*.tfstate.*
+terraform.tfstate.d/
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Variable files with real values
+*.tfvars
+*.tfvars.json
+!example.tfvars
+!terraform.tfvars.example
+
+# Plan output
+*.tfplan
+tfplan
+plan.out
+
+# Override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# CLI configuration
+.terraformrc
+terraform.rc
+
+# The lock file is committed on purpose - reproducible provider versions
+!.terraform.lock.hcl
+
+# Editor and OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Secrets
+*.pem
+*.key
+.env
